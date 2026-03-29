@@ -1,0 +1,8 @@
+services:
+  tampio:
+    build: .
+    volumes:
+      - .:/tampiorama
+    working_dir: /tampiorama
+    stdin_open: true
+    tty: true
