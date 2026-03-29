@@ -16,3 +16,9 @@ npm-debug.log*
 # Mac and Windows breadcrumbs
 .DS_Store
 Thumbs.db
+
+# Compiled Tampio output — generated from .itp source files via `make`
+examples/**/*.html
+
+# Hiding temp files
+diff.txt
