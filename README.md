@@ -58,6 +58,10 @@ See [`docs/cheatsheet.md`](docs/cheatsheet.md) for a map of Finnish grammatical 
 | `examples/async/` | DOM click handlers, mutable state |
 | `examples/program/` | Capstone combining recursion and list iteration |
 
+## Testing
+
+See [`docs/testing.md`](docs/testing.md) for a step-by-step guide to verifying each example.
+
 ## Local Setup (without Docker)
 
 See [`docs/install.md`](docs/install.md) for instructions on installing `libvoikko` and `tampio` natively.
