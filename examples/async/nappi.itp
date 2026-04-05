@@ -6,11 +6,10 @@
 #
 # State is stored in a "muuttuja" (variable object with an "arvo" field).
 # "kasvatetaan yhdellä" increments the stored value in place.
-# "näytetään käyttäjälle" writes the current value to the page output.
 #
 # DOM utilities:
 #   etsii elementin nimellä "id" tuloksenaan X  = document.getElementById
-#   kirjoitetaan koodi "html"                    = element.innerHTML =
+#   kirjoitetaan koodi "html"                    = element.innerHTML += (append)
 #   pyyhitään                                    = element.innerHTML = ""
 
 # Global counter — persists across button clicks
@@ -18,12 +17,13 @@ Olkoon kiva laskuri uusi muuttuja, jonka arvo on nolla.
 
 Kun nykyinen sivu avautuu,
 	nykyinen sivu etsii elementin nimellä "output" tuloksenaan kiva alue,
-	kivalle alueelle kirjoitetaan koodi "<p><button id='natti'>+1</button> <button id='hieno'>+10</button></p>",
+	kivalle alueelle kirjoitetaan koodi "<p><button id='natti'>+1</button> <button id='hieno'>+10</button></p><p id='tally'></p>",
 	nykyinen sivu etsii elementin nimellä "natti" tuloksenaan nätti nappi,
 	nykyinen sivu etsii elementin nimellä "hieno" tuloksenaan hieno nappi,
+	nykyinen sivu etsii elementin nimellä "tally" tuloksenaan kaunis alue,
 	nättiä nappia painettaessa käyköön niin, että
 			kivan laskurin arvoa kasvatetaan yhdellä
-		ja	kivan laskurin arvo näytetään käyttäjälle
+		ja	kauniille alueelle kirjoitetaan koodi "▪ "
 ja	hienoa nappia painettaessa käyköön niin, että
 			kivan laskurin arvoa kasvatetaan kymmenellä
-		ja	kivan laskurin arvo näytetään käyttäjälle.
+		ja	kauniille alueelle kirjoitetaan koodi "▪▪▪▪▪▪▪▪▪▪ ".

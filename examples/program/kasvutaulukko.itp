@@ -35,21 +35,11 @@ Pienen luvun kani on
 # n = 1 .. 7
 Olkoon kiva lista uusi lista, jonka alkioita ovat yksi, kaksi, kolme, neljä, viisi, kuusi ja seitsemän eikä muuta.
 
-# Mutable variable for the interactive prompt
-Olkoon pieni muuttuja uusi muuttuja, jonka arvo on nolla.
-
 # --- Page ---
 
 Kun nykyinen sivu avautuu,
 	nykyinen sivu näyttää tekstin "<h2>Kertoma (n!)</h2><p>",
 	nykyinen sivu näyttää kivan listan jokaisen alkion kertoman,
 	nykyinen sivu näyttää tekstin "</p><h2>Fibonacci-kani (fib(n))</h2><p>",
-	nykyinen sivu näyttää kivan listan jokaisen alkion kanin,
-	nykyinen sivu näyttää tekstin "</p>",
-	nykyinen sivu etsii elementin nimellä "output" tuloksenaan kiva alue,
-	kivalle alueelle kirjoitetaan koodi "<h2>Kokeile itse</h2><p><button id='laske'>Syötä luku →</button></p>",
-	nykyinen sivu etsii elementin nimellä "laske" tuloksenaan nätti nappi
-ja	nättiä nappia painettaessa käyköön niin, että
-			pieneen muuttujaan luetaan luku,
-			pienen muuttujan arvon kertoma näytetään käyttäjälle
-		ja	pienen muuttujan arvon kani näytetään käyttäjälle.
+	nykyinen sivu näyttää kivan listan jokaisen alkion kanin
+ja	nykyinen sivu näyttää tekstin "</p>".
